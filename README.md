@@ -473,6 +473,4 @@ Remember to set these environment variables in your deployment platform:
 
 **⭐ Star this repository if you find it helpful!**
 
-Made with ❤️ by [Pavan Surya Chintada](https://github.com/PavanSuryaChintada)
-
 </div>
